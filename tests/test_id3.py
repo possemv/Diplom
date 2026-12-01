@@ -19,6 +19,7 @@ def test_entropy_balanced_is_one():
 
 def test_entropy_empty_is_zero(df):
     assert id3.entropy(df.iloc[0:0], "Decyzja") == 0
+    assert 1==2
 
 def test_information_gain_and_best_attribute(df):
     assert id3.information_gain(df, "Wiatr", "Decyzja") == pytest.approx(0.8113, abs=1e-3)
