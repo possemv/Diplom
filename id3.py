@@ -79,7 +79,7 @@ def get_condition_cols(df, decision_col):
 def get_errors(df, condition_cols, consistency):
     errors = []
     if not consistency["is_consistent"]:
-        errors.append("Tablica jest niespójna. Wierszy z takimi samymi warunkami mają różne decyzje. Liczba konfliktów: " + str(len(consistency["conflicts"])))
+        errors.append("Tablica jest niespójna. Wiersze z takimi samymi warunkami mają różne decyzje. Liczba konfliktów: " + str(len(consistency["conflicts"])))
 
     for col in condition_cols:
         if df[col].nunique() == len(df):
